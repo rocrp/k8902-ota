@@ -1,0 +1,9 @@
+{
+  "app": "badge",
+  "version": "001.001.001",
+  "build_id": "3365c3c2063c129e",
+  "sota_sha256": "c83b89f876b0cf9ff749bc3057ffc729a2707da495295ba998eb02bed0bea28e",
+  "size": 22624,
+  "url": "https://rocrp.github.io/k8902-ota/main/c83b89f876b0cf9ff749bc3057ffc729a2707da495295ba998eb02bed0bea28e.sota",
+  "published_at": "2026-12-12T08:31:15Z"
+}
